@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Student Login Portal</h1>
+      <p class="subtitle">Create your account or login securely.</p>
+
+      <div class="tabs">
+        <button id="showRegister" class="tab active" type="button">Create Account</button>
+        <button id="showLogin" class="tab" type="button">Login</button>
+      </div>
+
+      <form id="registerForm" class="form">
+        <label>
+          Full Name
+          <input type="text" name="fullName" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Password (min 8 chars)
+          <input type="password" name="password" minlength="8" required />
+        </label>
+        <button type="submit">Create Account</button>
+      </form>
+
+      <form id="loginForm" class="form hidden">
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" required />
+        </label>
+        <button type="submit">Login</button>
+      </form>
+
+      <section id="dashboard" class="hidden dashboard">
+        <h2>Welcome, <span id="studentName"></span>!</h2>
+        <p>You are successfully logged in.</p>
+        <button id="logoutBtn" type="button">Logout</button>
+      </section>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
